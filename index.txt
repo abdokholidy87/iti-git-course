@@ -1,1 +1,4 @@
+HEAD
 ANOTHER CHANGE on MAIN line 1
+This line is modified on CONFLICT branch
+conflict-branch
